@@ -1,6 +1,6 @@
 Welcome to the cypressAscend wiki!
 
-#Setup for cypress and real world application [RWA](https://www.cypress.io/blog/2020/06/11/introducing-the-cypress-real-world-app/)
+# Setup for cypress and real world application [RWA](https://www.cypress.io/blog/2020/06/11/introducing-the-cypress-real-world-app/)
 
 Prerequisites:
 1. Downloading and installing Node.js, NPM & Yarn
@@ -21,4 +21,8 @@ Prerequisites:
 [Checking your version of Yarn](https://yarnpkg.com/getting-started/install#about-global-installs)
 `yarn --version`
 
-##Get started with the RWA:
+## Get started with the RWA:
+
+1. Clone the repository from github
+`git clone https://github.com/cypress-io/cypress-realworld-app.git`
+
