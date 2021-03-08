@@ -23,11 +23,25 @@ Prerequisites:
 
 `yarn --version`
 
-![Checking versions installed](https://photos.app.goo.gl/PmPS5wmE7ADTQpkY8)
-
-
 ## Get started with the RWA:
 
-1. Clone the repository from github
-`git clone https://github.com/cypress-io/cypress-realworld-app.git`
+1. On your terminal (CMD), make a new folder on your preference location (i.e. C:\Documents\CypressProject)
+
+`cd Documents`
+
+`mkdir CypressProject`
+
+`cd cypressproject`
+
+2. Clone the repository from github:
+
+`C:\Documents\CypressProject> git clone https://github.com/cypress-io/cypress-realworld-app.git`
+
+3. For the following commands you need to enter to the new folder that was crated / Cloned
+
+`C:\Documents\CypressProject> cd cypress-realworld-app`
+
+4. Install all the dependencies of the project
+
+`C:\Documents\CypressProject\cypress-realworld-app> yarn install`
 
