@@ -16,10 +16,15 @@ Prerequisites:
 2. [Checking your version of npm and Node.js](https://docs.npmjs.com/downloading-and-installing-node-js-and-npm#checking-your-version-of-npm-and-nodejs)
 
 `node -v`
+
 `npm -v`
 
 [Checking your version of Yarn](https://yarnpkg.com/getting-started/install#about-global-installs)
+
 `yarn --version`
+
+![Checking versions installed](https://photos.app.goo.gl/PmPS5wmE7ADTQpkY8)
+
 
 ## Get started with the RWA:
 
