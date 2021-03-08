@@ -27,11 +27,11 @@ Prerequisites:
 
 1. On your terminal (CMD), make a new folder on your preference location (i.e. C:\Documents\CypressProject)
 
-`cd Documents`
+`C:\> cd Documents`
 
-`mkdir CypressProject`
+`C:\Documents> mkdir CypressProject`
 
-`cd cypressproject`
+`C:\Documents> cd cypressproject`
 
 2. Clone the repository from github:
 
@@ -44,4 +44,16 @@ Prerequisites:
 4. Install all the dependencies of the project
 
 `C:\Documents\CypressProject\cypress-realworld-app> yarn install`
+
+5. Start the app on a localhost 3000
+
+`C:\Documents\CypressProject\cypress-realworld-app> yarn start`
+
+6. open a new terminal (CDM) to Start testing with cypress.
+
+`C:\> cd Documents\CypressProject\cypress-realworld-app`
+
+`C:\Documents\CypressProject\cypress-realworld-app> yarn cypress:open`
+
+6. Open your project folder on your IDE of preference to edit any part of the project.
 
