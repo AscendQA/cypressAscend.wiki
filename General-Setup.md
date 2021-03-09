@@ -45,7 +45,7 @@ Welcome to the cypressAscend wiki!
 
 `C:\Documents\CypressProject\cypress-realworld-app> yarn install`
 
-5. Start the app on a localhost 3000
+5. Start the app on a localhost 3000 Note: leave this terminal open
 
 `C:\Documents\CypressProject\cypress-realworld-app> yarn start`
 
