@@ -7,13 +7,9 @@
 
 ## Start the app on Atom
 
-1. First, we will install a terminal/command line we can use directly in Atom. Inside of Atom. (going to the menu option file > setting)
+1. Use terminal/command line directly in CMD
 
-2. In the settings, click on the install tab, search for “platformio-ide-terminal” in the search bar, and hit `Install`
-
-3. Open up the terminal by going to the menu option `Packages > platformio-ide-terminal > Toggle`
-
-4. On your project folder (i.e. C:\Documents\CypressProject\cypress-realworld-app>) introduce 
+2. On your project folder (i.e. C:\Documents\CypressProject\cypress-realworld-app>) introduce 
 
 `yarn start`
 
@@ -21,7 +17,7 @@
 
 ## Start testing with Cypress
 
-1. Open a second terminal (Split terminal - go to terminal>split terminal)
-2. on the same location (project folder cypress-realworld-app) introduce
+1. Open a second terminal using CMD.
+2. On the same location (project folder cypress-realworld-app) introduce
 
 `yarn cypress:open`
